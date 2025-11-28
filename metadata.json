@@ -1,0 +1,5 @@
+{
+  "name": "InsTenants System",
+  "description": "A comprehensive Tenant Management System with dashboard analytics, CRUD operations for tenants and landlords, and payment tracking, enhanced with AI insights.",
+  "requestFramePermissions": []
+}
